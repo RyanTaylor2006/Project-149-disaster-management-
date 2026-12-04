@@ -1,0 +1,34 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.fresh_venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# Logs, local databases, and build artifacts
+*.log
+*.db
+*.sqlite3
+node_modules/
+dist/
+build/
+.pytest_cache/
